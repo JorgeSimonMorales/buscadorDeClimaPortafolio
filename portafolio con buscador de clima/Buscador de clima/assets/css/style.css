@@ -1,0 +1,211 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212; /* Fondo muy oscuro */
+    color: #e0e0e0; /* Texto claro pero no blanco puro */
+    font-family: 'Roboto Mono', monospace; /* Fuente estilo código */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Estilo del Header */
+.hero {
+    padding: 60px 0;
+    border-bottom: 1px solid #333;
+    text-align: center;
+}
+
+.highlight {
+    color: #bb86fc; /* Color acento (morado neón) */
+    text-shadow: 0 0 10px rgba(187, 134, 252, 0.5);
+}
+
+.social-links a {
+    color: #03dac6; /* Color secundario (teal) */
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* Títulos de sección */
+h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #bb86fc;
+    border-left: 4px solid #03dac6;
+    padding-left: 10px;
+}
+
+/* Tarjetas (Cards) */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #1e1e1e; /* Un poco más claro que el fondo */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #bb86fc;
+}
+
+.loading {
+    color: #888;
+    font-style: italic;
+}
+
+/* Estilos específicos del clima */
+.temp {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #e0e0e0;
+}
+
+.condition {
+    color: #03dac6;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}body {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    font-family: 'Roboto Mono', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.monitor-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.back-link {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+.highlight {
+    color: #03dac6;
+}
+
+/* Estilos del Buscador */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    background: #1e1e1e;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 12px;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+button {
+    background: #bb86fc;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #9955e8;
+}
+
+/* Tarjeta de Clima */
+.weather-card {
+    background: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    border: 1px solid #333;
+    transition: all 0.5s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Área de la imagen dinámica */
+.weather-visual {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-color: #333; /* Color base si falla la imagen */
+    filter: grayscale(40%); /* Toque oscuro/desaturado */
+    transition: background-image 0.5s ease-in-out;
+}
+
+.weather-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.temp-display {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.condition {
+    color: #03dac6;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    font-size: 0.8rem;
+    color: #888;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+.error-msg {
+    color: #cf6679;
+    text-align: center;
+    margin-top: 10px;
+}

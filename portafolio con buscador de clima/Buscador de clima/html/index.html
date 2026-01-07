@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor Climático</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="monitor-container">
+        <header>
+            <a href="../../portafolio/index.html" class="back-link">← Volver al Portafolio</a>
+            <h1><span class="highlight"></span> Revisa el clima de tu ciudad aquí</h1>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Ingrese ciudad (ej: Santiago)...">
+            <button onclick="buscarClima()">Buscar</button>
+        </div>
+
+        <div id="resultCard" class="weather-card hidden">
+            <div class="weather-visual" id="weatherImage"></div>
+            
+            <div class="weather-info">
+                <h2 id="cityName">Ciudad</h2>
+                <div class="temp-display">
+                    <span id="temperature">--</span>°C
+                </div>
+                <p id="description" class="condition">Esperando datos...</p>
+                
+                <div class="details">
+                    <p>Viento: <span id="windSpeed">--</span> km/h</p>
+                    <p>Lat/Lon: <span id="coords">-- / --</span></p>
+                </div>
+            </div>
+        </div>
+
+        <p id="errorMessage" class="error-msg"></p>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
